@@ -2,6 +2,8 @@
 
 ## List Videos
 
+## Get Video
+
 ## Create Video
 
 ## Update Video
