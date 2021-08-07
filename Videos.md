@@ -8,6 +8,10 @@ Request type:
 
 `GET | HEAD`
 
+Ability needed:
+
+`READ`
+
 Request Url:
 
 `http://embedily.com/api/videos`
@@ -27,6 +31,10 @@ Request type:
 
 `GET | HEAD`
 
+Ability needed:
+
+`READ`
+
 Request Url:
 
 `http://embedily.com/api/videos/{uuid}`
@@ -44,6 +52,10 @@ Create a new Video. The `video_url` attribute is required.
 Request type:
 
 `POST`
+
+Ability needed:
+
+`CREATE`
 
 Request Url:
 
@@ -69,6 +81,10 @@ Update information for a Video. All attributes are optional. If not set, the att
 Request type:
 
 `PATCH`
+
+Ability needed:
+
+`UPDATE`
 
 Request Url:
 
@@ -96,6 +112,10 @@ Request Url:
 Delete a Video.
 
 Request type:
+
+`DELETE`
+
+Ability needed:
 
 `DELETE`
 
