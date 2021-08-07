@@ -10,3 +10,10 @@ To authenticate a request, send your API Key as a bearer token in the request he
 **Security Scheme Type**: API Key
 
 **Header parameter name**: Authorization
+
+## Granted abilities
+
+Embedily allows you to assign "abilities" to tokens. These tokens may be granted abilities/scopes which specify which actions the tokens are allowed to perform.
+
+![Image](https://user-images.githubusercontent.com/15586492/128596652-c2110c23-f824-43bb-a09f-a474f25635ab.png)
+
